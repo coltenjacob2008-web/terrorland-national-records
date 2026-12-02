@@ -1,5 +1,37 @@
+
 {
   "version": 1,
-  "last_updated": "2247-05-18",
-  "documents": []
+  "last_updated": "2247-02-18",
+  "documents": [
+    {
+      "id": "TRL-FIN-2246-001",
+      "title": "Federal Budget Summary, Fiscal Year 2246",
+      "directorate": "FINANCE",
+      "classification": "PUBLIC",
+      "publication_status": "PUBLISHED",
+      "description": "A public summary of federal revenue, expenditure, and departmental allocations for fiscal year 2246.",
+      "file": "documents/finance/federal-budget-summary-2246.pdf",
+      "published_at": "2247-01-12"
+    },
+    {
+      "id": "TRL-INF-2246-004",
+      "title": "National Infrastructure Programme: Annual Progress Report",
+      "directorate": "INFRASTRUCTURE",
+      "classification": "PUBLIC",
+      "publication_status": "PUBLISHED",
+      "description": "Annual progress summary for selected national transport, water, and energy infrastructure programmes.",
+      "file": "documents/infrastructure/infrastructure-progress-2246.pdf",
+      "published_at": "2247-02-03"
+    },
+    {
+      "id": "TRL-CIV-2246-002",
+      "title": "Public Service Staffing Statistics, 2246",
+      "directorate": "CIVIL_SERVICE",
+      "classification": "PUBLIC",
+      "publication_status": "PUBLISHED",
+      "description": "Aggregated statistics on federal public service staffing by broad employment group.",
+      "file": "documents/civil-service/public-service-staffing-2246.pdf",
+      "published_at": "2247-02-18"
+    }
+  ]
 }
