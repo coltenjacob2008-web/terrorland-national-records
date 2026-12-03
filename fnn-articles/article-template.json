@@ -1,0 +1,34 @@
+{
+  "id": "fnn-2247-001",
+  "headline": "Article headline",
+  "subheadline": "A concise standfirst summarising the report.",
+  "category": "Politics",
+  "type": "News report",
+  "tags": ["Parliament", "Government"],
+  "author": {
+    "name": "Reporter Name",
+    "title": "Correspondent"
+  },
+  "desk": "FNN Parliamentary Bureau",
+  "source": "Federal News Network",
+  "publishedAt": "2247-08-14T10:30:00Z",
+  "updatedAt": null,
+  "featured": false,
+  "breaking": false,
+  "readingTime": 4,
+  "featuredImage": {
+    "src": "https://images.example.com/story-image.jpg",
+    "alt": "Description of the photograph",
+    "caption": "Caption displayed below the photograph.",
+    "credit": "Image credit"
+  },
+  "content": [
+    { "type": "paragraph", "text": "Opening paragraph of the report." },
+    { "type": "heading", "text": "A section heading" },
+    { "type": "paragraph", "text": "Further reporting and context." },
+    { "type": "quote", "text": "A direct quotation from a named source.", "attribution": "Source name or office" },
+    { "type": "image", "src": "politics/secondary-image.jpg", "alt": "A second image", "caption": "An inline image caption." },
+    { "type": "link", "url": "https://example.com/source", "label": "Related source" }
+  ],
+  "relatedArticles": []
+}
