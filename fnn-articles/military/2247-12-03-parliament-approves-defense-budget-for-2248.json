@@ -1,0 +1,31 @@
+{
+  "id": "fnn-20261203-71yph",
+  "headline": "Parliament Approves Defense Budget for 2248",
+  "subheadline": "The Assembly voted 321-179 to approve the largest defense budget in Terrorland's history, allocating 18% of GDP to military spending.",
+  "category": "Military",
+  "type": "News report",
+  "author": {
+    "name": "FNN Evening Desk"
+  },
+  "desk": "Federal News Network",
+  "publishedAt": "2247-12-03T15:25:00.000Z",
+  "readingTime": 4,
+  "featured": false,
+  "breaking": true,
+  "tags": [
+    "Parliament",
+    "Government"
+  ],
+  "featuredImage": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Australian_House_of_Representatives_-_Parliament_of_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "alt": "Parliament",
+    "caption": "The parliament has announced the Defence Budget for 2248",
+    "credit": "JJ Harrison (https://www.jjharrison.com.au/"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "In a late-night session that stretched into the early hours of Thursday, the Assembly of Delegates voted 321 to 179 to pass the Defense Appropriations Act for fiscal year 2248. The Cr 756 billion budget represents a 4.2% increase over the previous year and includes funding for three new dreadnought-class vessels, a 15% expansion of the Orbital Defense Grid, and a 6% pay increase for all active duty personnel across all five branches of the Terrorland Defense Forces. Chancellor Valerius Aethelred praised the Assembly for its bipartisan support, stating that the budget ensures the Republic remains the preeminent military power in the solar system. Opposition leaders voiced concerns about the growing share of GDP devoted to defense, but ultimately conceded that the security environment requires continued investment. The budget now moves to the Senate for final approval, with expectations of passage before the end of the fiscal quarter."
+    }
+  ]
+}
