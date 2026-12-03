@@ -26,6 +26,12 @@
     {
       "type": "paragraph",
       "text": "In a late-night session that stretched into the early hours of Thursday, the Assembly of Delegates voted 321 to 179 to pass the Defense Appropriations Act for fiscal year 2248. The Cr 756 billion budget represents a 4.2% increase over the previous year and includes funding for three new dreadnought-class vessels, a 15% expansion of the Orbital Defense Grid, and a 6% pay increase for all active duty personnel across all five branches of the Terrorland Defense Forces. Chancellor Valerius Aethelred praised the Assembly for its bipartisan support, stating that the budget ensures the Republic remains the preeminent military power in the solar system. Opposition leaders voiced concerns about the growing share of GDP devoted to defense, but ultimately conceded that the security environment requires continued investment. The budget now moves to the Senate for final approval, with expectations of passage before the end of the fiscal quarter."
+    },
+    {
+      "type": "image",
+      "src": "https://raw.githubusercontent.com/coltenjacob2008-web/terrorland-national-records/main/fnn-images/parliament.jpg",
+      "alt": "Parliament",
+      "caption": ""
     }
   ]
 }
