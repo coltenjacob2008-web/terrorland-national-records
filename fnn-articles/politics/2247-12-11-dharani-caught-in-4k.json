@@ -1,0 +1,27 @@
+{
+  "id": "fnn-20261211-x4q7k",
+  "headline": "Dharani caught in 4K",
+  "subheadline": "Hello World...",
+  "category": "Politics",
+  "type": "News report",
+  "author": {
+    "name": "Dharani"
+  },
+  "desk": "Federal News Network",
+  "publishedAt": "2247-12-11T12:29:00.000Z",
+  "readingTime": 1,
+  "featured": false,
+  "breaking": true,
+  "featuredImage": {
+    "src": "https://raw.githubusercontent.com/coltenjacob2008-web/terrorland-national-records/main/fnn-images/society.jpg",
+    "alt": "",
+    "caption": "",
+    "credit": "Dharani in 4K"
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "It was such a big thing, I say... I could not believe my eyes at all... Like bro what are you doing... "
+    }
+  ]
+}
