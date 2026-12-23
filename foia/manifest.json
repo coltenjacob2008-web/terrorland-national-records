@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T19:42:44.837Z",
+  "documents": [
+    {
+      "id": "foia-2026-543",
+      "caseNumber": "FOIA-2026-6701",
+      "title": "Parliamentary Record Disclosure",
+      "summary": "Official document released in response to a public FOIA request.",
+      "agency": "Federal Records Office",
+      "category": "Declassified",
+      "classification": "UNCLASSIFIED",
+      "releaseStatus": "released_in_part",
+      "exemptions": [
+        "(b)(6)",
+        "TL-102"
+      ],
+      "file": "published/2026/declassified/foia-2026-543-v1.pdf",
+      "pages": 2,
+      "bytes": 1665494,
+      "sha256": "93c74a9251380a1cf96a6a7b80cfc13d7034c38567eb2a1fbb4529c2c49f963c",
+      "batesRange": "TL-FOIA-000001 - TL-FOIA-000002",
+      "version": 1,
+      "tags": [
+        "foia",
+        "public-record"
+      ],
+      "updatedAt": "2026-12-23T19:42:44.837Z",
+      "publishedAt": "2026-12-23T19:42:44.837Z"
+    }
+  ]
+}
