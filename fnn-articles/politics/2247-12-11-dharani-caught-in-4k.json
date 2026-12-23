@@ -21,7 +21,28 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "It was such a big thing, I say... I could not believe my eyes at all... Like bro what are you doing... "
+      "text": "It was such a big thing, I say... I could not believe my eyes at all... Like bro what are you doing... ",
+      "runs": [
+        {
+          "text": "It "
+        },
+        {
+          "text": "was such a big thing, I say... I could not believe my eyes at all... Like bro what are you doing.",
+          "marks": [
+            "accent",
+            "bold"
+          ],
+          "gradient": "aurora"
+        },
+        {
+          "text": ".. ",
+          "gradient": "aurora"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": ""
     }
   ]
 }
